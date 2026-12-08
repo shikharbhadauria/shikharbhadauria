@@ -45,6 +45,7 @@ recent_work:
   - Napses: Tax Uttaram for Deloitte (NestJS, PostgreSQL, RBAC) and Metalynk (2,000+ active users)
   - TCS: SRE for AGL Energy (SLI/SLO observability, Terraform)
 side_projects:
+  - Company Radar: agentic company research, a LangGraph planner, search and synthesizer loop with cited verdicts
   - Focusly: AI productivity PWA with a remote MCP server (OAuth 2.1) for Claude, ChatGPT and Cursor
   - LLM Eval Harness: golden-dataset regression evals and a CI gate for LLM judges
 focus:
