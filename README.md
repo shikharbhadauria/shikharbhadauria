@@ -37,7 +37,7 @@
 name: Shikhar Singh Bhadauria
 role: AI Engineer · Full Stack (Python & TypeScript)
 location: Bengaluru, India 🇮🇳
-experience: 4+ years, 1.5+ shipping production LLM systems
+experience: 4+ years, 2+ shipping production LLM systems
 recent_work:
   - Palo Alto Networks (via Ascendion): Case AI Auto Audit, an LLM audit platform for support cases
     (Gemini 2.5 Flash on Vertex AI, structured outputs, golden-dataset evaluation, human-in-the-loop)
@@ -70,20 +70,20 @@ open_to: AI engineering, backend and full-stack roles
       <a href="https://company-radar-delta.vercel.app">Live demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧪 <a href="https://github.com/shikharbhadauria/llm-eval-harness">LLM Eval Harness</a></h3>
-      Golden-dataset regression evals for rule-based LLM judges. Per-rule accuracy, fail precision and recall, cost and latency, with a CI gate that blocks any prompt or model change that regresses.
-      <br/><br/>
-      <b>Stack:</b> Python, Claude structured outputs, pytest, GitHub Actions, Next.js
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
       <h3>✅ Focusly</h3>
       Offline-first productivity PWA with an AI layer. An in-app tool-calling assistant (text or Whisper voice) with confirm-before-delete and Undo on every change, and the same 60 Zod-validated tools exposed through a remote MCP server (OAuth 2.1, PKCE) so Claude, ChatGPT, Gemini CLI and Cursor can use it directly. Row-level security on every call.
       <br/><br/>
       <b>Stack:</b> Next.js, TypeScript, MCP, LLM tool calling, Zod, Whisper, Supabase (Postgres + RLS)
       <br/><br/>
       <a href="https://focusly.rocketbrains.in">Live app</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧪 <a href="https://github.com/shikharbhadauria/llm-eval-harness">LLM Eval Harness</a></h3>
+      Golden-dataset regression evals for rule-based LLM judges. Per-rule accuracy, fail precision and recall, cost and latency, with a CI gate that blocks any prompt or model change that regresses.
+      <br/><br/>
+      <b>Stack:</b> Python, Claude structured outputs, pytest, GitHub Actions, Next.js
     </td>
   </tr>
 </table>
